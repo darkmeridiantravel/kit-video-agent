@@ -1,0 +1,23 @@
+FECHA Y HORA:
+VIDEO ACTUAL:
+PROYECTO DE DAVINCI:
+ÚLTIMA ETAPA COMPLETADA:
+ETAPA ACTUAL:
+ÚLTIMA ACCIÓN VERIFICADA:
+APROBACIONES RECIBIDAS:
+APROBACIONES PENDIENTES:
+PREVIEWS PRESENTADOS / ESTADO:
+- Recorte/reposición:
+- Estabilización/color/limpieza de voz:
+- Mapas:
+- Mezcla de audio:
+- Selección/licencia de stock:
+- Partes 1 a 7 (una aprobación por parte):
+FOTO DE IDENTIDAD / MINIATURAS (conceptos, archivos o prompts pendientes):
+ARCHIVOS CREADOS O MODIFICADOS:
+ERRORES ENCONTRADOS:
+SOLUCIONES INTENTADAS:
+PRÓXIMA ACCIÓN CONCRETA:
+PROBLEMAS QUE IMPIDEN CONTINUAR:
+
+No incluir claves, contraseñas ni credenciales. No marcar como terminado lo que solo se intentó.

@@ -1,0 +1,6 @@
+# Plantilla sin secretos; completar solo tras confirmación de la autora.
+proveedor=PENDIENTE (autora)
+modelo_principal=PENDIENTE (autora: ID exacto del catálogo vigente)
+modelo_respaldo=PENDIENTE (autora: ID exacto del catálogo vigente)
+limite_pasos_por_orden=PENDIENTE (autora: máximo de pasos permitido por acción)
+# Credenciales: no van en este archivo; usar el mecanismo seguro autorizado.

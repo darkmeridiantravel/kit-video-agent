@@ -1,0 +1,12 @@
+{
+  "source_archive": "kit_oficial_v3.zip",
+  "source_csv_sha256": "7745a27f1951bf57cbe260c6ad0aa0ba61cb7a2d5caf69004177ad7e3bdf6ba7",
+  "migrated_csv": "proyectos/nauru/recursos.csv",
+  "migrated_csv_sha256": "6b6189edd82208a0d38fdd1fd06f25eb6dbd3ad21ab6518addc996305e04ee9a",
+  "rows": 156,
+  "uso_declarado_por_autora_preserved_exactly": true,
+  "licencia_verificada_initial_values": {
+    "no": 156
+  },
+  "mapping": "estado_uso_confirmado -> uso_declarado_por_autora (verbatim); licencia_verificada -> no"
+}

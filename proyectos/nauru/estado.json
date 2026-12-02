@@ -1,0 +1,65 @@
+{
+  "project_id": "nauru",
+  "episode_name": "Nauru",
+  "created_at": null,
+  "current_stage": "reference_review",
+  "current_stage_index": 0,
+  "current_part": null,
+  "completed_stages": [],
+  "approved_stages": [],
+  "pending_approval": null,
+  "section_approvals": {
+    "1": "not_started",
+    "2": "not_started",
+    "3": "not_started",
+    "4": "not_started",
+    "5": "not_started",
+    "6": "not_started",
+    "7": "not_started"
+  },
+  "previews": {
+    "trim_and_reframe": "not_started",
+    "stabilization_color_voice": "not_started",
+    "maps": "not_started",
+    "audio_mix": "not_started",
+    "stock_selection_and_license": "not_started",
+    "final_global_review": "not_started"
+  },
+  "davinci_project_path": "02_PROYECTO_DAVINCI/serie 82 bucketlist.drp",
+  "source_files": {
+    "raw_video": "PXL_20261026_155202456.mp4",
+    "final_reference": "Nauru.mp4",
+    "project_file": "serie 82 bucketlist.drp"
+  },
+  "scope_constraints": [
+    "serie 82 bucketlist.drp se entregó solo como referencia para análisis; no modificar la timeline ni el archivo .drp.",
+    "PXL_20261026_155202456.mp4 y Nauru.mp4 son referencias; no alterarlos ni incluirlos en este ZIP."
+  ],
+  "last_verified_action": "Comparación documental de crudo, montaje final y proyecto DaVinci en modo de análisis/solo lectura; no se modificó la timeline.",
+  "approvals_received": [],
+  "approvals_pending": [],
+  "identity_thumbnail_status": "not_started",
+  "titles_and_metadata_status": "not_started",
+  "created_or_modified_files": [],
+  "errors": [],
+  "solutions_attempted": [],
+  "blockers": [
+    "Fuentes/licencias/atribuciones por archivo pendientes.",
+    "Evaluación de realismo y declaración de YouTube Studio pendientes.",
+    "Versión/capturas del entorno local para recetas visuales pendientes."
+  ],
+  "next_action": "Completar verificación de procedencia/licencias y revisar la ayuda vigente de YouTube Studio antes de publicar.",
+  "notes": "Plantilla genérica. No registrar una aprobación que no haya dado el usuario. Solo el botón Aprobar puede escribir approved_stages.",
+  "author_decisions": [
+    "Los clips propios nauru_*.mp4 se consideran ilustraciones generadas; no poner rótulo de IA dentro del video. Esta decisión no sustituye la evaluación/declaración en YouTube Studio.",
+    "Se recortaron opciones/tomas de alojamiento por preferencia editorial y se omitieron proveedor/precio de eSIM para no publicitarlo gratuitamente."
+  ],
+  "youtube_ai_disclosure": {
+    "status": "pending_author_review",
+    "content_ia": "sí: el final contiene ilustraciones generadas declaradas",
+    "parece_realista": "revisar recurso por recurso",
+    "current_help_checked": true,
+    "checked_on": "2026-11-02",
+    "music_ai": "revisar origen de cada pista"
+  }
+}

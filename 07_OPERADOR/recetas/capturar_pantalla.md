@@ -1,0 +1,22 @@
+# RECETA: capturar_pantalla
+
+## PRECONDICIONES
+La app debe estar registrada en `config/operador_autorizado.json`, con `estado=autorizado`, campos completos y capacidades compatibles con esta acción; si falta el registro, está `no_registrado` o no coincide equipo/versión/capacidad, no actúes. La receta visual queda **PENDIENTE (capturas de la autora)** hasta disponer de capturas recientes y versión local. Confirmá aplicación/ventana, alcance y autorización específica; no inventes controles, coordenadas ni atajos.
+
+## ENTRADAS
+Ventana objetivo, propósito y destino autorizado.
+
+## PASOS
+1. Confirmá que el pedido está autorizado, que la ventana/proyecto/destino coinciden y que no hay datos sensibles expuestos.
+2. **PENDIENTE (capturas de la autora):** faltan capturas propias, versión local y atajos/controles comprobados para esta interfaz. No inventes menús, coordenadas, atajos ni clicks. No ejecutes la parte visual hasta completar este requisito.
+3. PENDIENTE (capturas de la autora): método local de captura y carpeta de destino.
+4. Comprobá el resultado y guardá la evidencia únicamente en la ruta aprobada. No amplíes la acción a otros clips, archivos o proyectos.
+
+## ÉXITO SE VE ASÍ
+El archivo existe, abre correctamente y muestra el estado solicitado sin datos sensibles.
+
+## SI FALLA
+No guardar capturas con claves, mensajes privados o información sensible; ocultar/cerrar antes y consultar si no es posible. Después de dos intentos fallidos, detenete, registrá el mensaje exacto y devolvé `necesita_ayuda`; no improvises otra interfaz.
+
+## ESTADO
+PENDIENTE (capturas de la autora) para los pasos de interfaz; las reglas de alcance, seguridad y verificación de esta receta sí son aplicables.

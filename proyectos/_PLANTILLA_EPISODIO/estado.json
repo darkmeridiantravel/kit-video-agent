@@ -1,0 +1,54 @@
+{
+  "project_id": "",
+  "episode_name": "",
+  "created_at": null,
+  "current_stage": "not_started",
+  "current_stage_index": 0,
+  "current_part": null,
+  "completed_stages": [],
+  "approved_stages": [],
+  "pending_approval": null,
+  "section_approvals": {
+    "1": "not_started",
+    "2": "not_started",
+    "3": "not_started",
+    "4": "not_started",
+    "5": "not_started",
+    "6": "not_started",
+    "7": "not_started"
+  },
+  "previews": {
+    "trim_and_reframe": "not_started",
+    "stabilization_color_voice": "not_started",
+    "maps": "not_started",
+    "audio_mix": "not_started",
+    "stock_selection_and_license": "not_started",
+    "final_global_review": "not_started"
+  },
+  "davinci_project_path": "",
+  "source_files": {
+    "raw_video": "",
+    "final_reference": "",
+    "project_file": ""
+  },
+  "scope_constraints": [],
+  "last_verified_action": "",
+  "approvals_received": [],
+  "approvals_pending": [],
+  "identity_thumbnail_status": "not_started",
+  "titles_and_metadata_status": "not_started",
+  "created_or_modified_files": [],
+  "errors": [],
+  "solutions_attempted": [],
+  "blockers": [],
+  "next_action": "initialize_project",
+  "notes": "Plantilla genérica. No registrar una aprobación que no haya dado el usuario. Solo el botón Aprobar puede escribir approved_stages.",
+  "author_decisions": [],
+  "youtube_ai_disclosure": {
+    "status": "not_reviewed",
+    "content_ia": "revisar",
+    "parece_realista": "revisar",
+    "current_help_checked": false,
+    "music_ai": "revisar"
+  }
+}

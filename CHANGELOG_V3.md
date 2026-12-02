@@ -1,0 +1,34 @@
+# CHANGELOG_V3
+
+| Archivo/ruta | Antes | Después | Motivo |
+|---|---|---|---|
+| `01_ESTILO_GLOBAL/00_INDICE_Y_METODOLOGIA.md` | Nauru decía que no se exigía leyenda pública de IA, sin separar Studio | Se aclara que la preferencia es solo no poner rótulo en pantalla y que Studio se revisa condicionalmente | A4; distinguir decisión de edición y divulgación |
+| `00_MASTER/AGENT_INSTRUCTIONS.md`, `DIRECTOR_INSTRUCTIONS.md` | Instrucciones neutrales con notas específicas de Nauru y regla factual dispersa | Voseo unificado, instrucciones permanentes generales; verificación apunta al workflow 2.6; software fuera de catálogo requiere aprobación | D3 y regla de estilo de instrucción |
+| `00_MASTER/RESUMEN_REGLAS_AUTORALES.md` | No existía | Extracción literal del bloque autoral confirmado, sin paráfrasis | B3 |
+| `00_MASTER/GUIAS_V2_BASE_SHA256.json` | No existía | Huellas/tamaños de texto base de las siete guías antes del único agregado autorizado | Trazabilidad de la regla de no reescritura |
+| `05_WORKFLOW/WORKFLOW_V2_DIRECTOR_OPERADOR.md` + fragmentos | Principio 1.1.3 favorecía UI en forma general; 2.6 no separaba control real de host/navegador; título 2.1 en minúscula; verificación de hechos ambigua; faltaba checklist IA | Roles separados Director/Operador, principio 3 alineado a 2.6, control remoto real, alcance único de verificación, título corregido y checklist condicional de Studio | D1–D2, A4 |
+| `WORKFLOW_V2.diff` | No existía | Diff completo para revisión/aprobación | D, requisito de entrega |
+| `05_WORKFLOW/PROMPT_MAESTRO_3_*` | Referencias históricas mezcladas con el workflow operativo | Trasladadas a `99_REFERENCIAS_HISTORICAS/` con aviso no operativo | C3 |
+| `proyectos/_PLANTILLA_EPISODIO/` | No existía | `estado.json`, `progreso.txt`, CSV vacío, notas y carpetas 00–13 de sección 5 | C1 |
+| `proyectos/nauru/` | Inventario/notas en carpetas globales; alcance del `.drp` no centralizado | Estado, progreso, 156 recursos, audio y pendientes por episodio; `.drp` solo referencia en `scope_constraints` | C1, D3 |
+| `config/README.md`, `config/modelo.txt.ejemplo` | No existían | Plantillas de proveedor/modelos/límite sin secretos | C2 |
+| `06_HERRAMIENTAS/aplicar_zoom.py`, `prueba_zoom_subpixel.py` | `zoompan` y sin test subpíxel | `scale eval=frame` + crop centrado por cuadro; test automático 1920×1080, 150 cuadros, 29.97 fps | B1 |
+| `06_HERRAMIENTAS/generar_archivo_de_edicion.py` | EDL de video sin múltiples pistas/timecode configurable | Audio y video por EDL separado, `--start-tc`, soporte explícito a 24/25/30 non-drop y rechazo de 23.976/29.97 | B2 |
+| `06_HERRAMIENTAS/construir_contexto.py`, `generar_resumen_reglas_autorales.py` | v2: parte1 80,927 B; etapa4 67,130 B | v3: parte1 20,689 B (−74.43%); etapa4 13,848 B (−79.37%); perfiles mínimo/etapa/parte/completo, resumen literal e inicio selectivo; compactos bajo 25,600 B | B3; tamaños medidos en `RESULTADOS_PRUEBAS.md` |
+| `06_HERRAMIENTAS/dividir_workflow.py` | Duplicaba `REGLAS_CONTROL_VISUAL.md` en 07_OPERADOR | Deja una sola copia canónica en el módulo | E3 |
+| `06_HERRAMIENTAS/registrar_recurso.py`, `inventario_audio.py`, `auditar_proyecto_solo_lectura.py` | Ruta global por defecto y no había auditoría .drp de solo lectura | CSV explícito con esquema v3, inventario por episodio y auditoría ZIP/CRC sin escritura | C1, D3 y seguridad |
+| `proyectos/nauru/recursos.csv`, `PENDIENTES_RECURSOS.csv`, `plantilla_creditos_descripcion.md` | 56 MP3 como medios visuales; créditos no estaban priorizados | 56 MP3 como audio (14 música/42 SFX); hipótesis sb_* y patrón Pixabay claramente pendientes; créditos en borrador y cola ordenada por riesgo | A1–A3 |
+| `07_OPERADOR/catalogo_acciones.md` y `recetas/` | Acciones agrupadas/incompletas, pasos no uniformes y sin precondiciones explícitas | Dos tablas con 19 acciones visuales y 12 herramientas CLI; 31 recetas con precondiciones/entradas/pasos/éxito/falla/estado; UI marcada pendiente | E1–E2 |
+| `07_OPERADOR/REGLAS_CONTROL_VISUAL.md` | Duplicada en 07 y en el módulo | Eliminada la copia de 07; queda la canónica | E3 |
+| `07_OPERADOR/README.md` | No explicaba el requisito de precondiciones por receta | Describe dos tablas, 31 recetas, capturas pendientes y falta de prueba en DaVinci | E2, E3 |
+| `12_METADATA_Y_CREDITOS/README.md`, `proyectos/nauru/12_METADATA_Y_CREDITOS/README.md` | Guía global contenía declaraciones/estadísticas de Nauru | Guía global genérica; procedencia, excepción YouTube, IA y límites específicos trasladados a la carpeta Nauru | C1, A1, A4 |
+| `proyectos/nauru/PENDIENTES_DE_LA_AUTORA.md` | Preferencia de rótulo y divulgación Studio podían leerse como una sola decisión; aplicaciones no detallaban todos los controles faltantes | Decisión de rótulo en pantalla separada de Studio; capturas, versiones y controles/atajos pendientes por DaVinci, Canva, Animate My Maps y stock; cada fila indica qué/por qué/bloqueo/estado | A4, F2 |
+| `README.md`, `00_MASTER/MASTER_INDEX.md`, `proyectos/nauru/README.md` | Rutas/puntos de inicio parciales o desactualizados | Navegación a ruta correcta del changelog, perfiles, plantilla y datos operativos por episodio | C1, F2 |
+| `00_MASTER/PROJECT_STATE_TEMPLATE.json` | Estado genérico no tenía alcance, decisiones de autora ni checklist IA | Campos de estado de alcance/decisiones/divulgación; aprobaciones permanecen vacías | A4, C1 |
+| `01_ESTILO_GLOBAL/00_INDICE_Y_METODOLOGIA.md` | Enlaces relativos de las siete guías apuntaban a nombres/rutas inexistentes | Enlaces actualizados a `02_PARTES_DEL_VIDEO/PART_*.md`; textos protegidos de las siete guías no se reescriben | Integridad documental |
+| `06_HERRAMIENTAS/verificar_kit.py` | No cubría todas las condiciones F1/F2 ni compilación explícita | Comprueba hashes, prefijos de guías, miniaturas, rutas/enlaces, compile en memoria, referencias históricas, catálogo↔31 recetas con precondiciones, CSV y temas de pendientes | F1, F2 |
+| `00_MASTER/MINIATURAS_SHA256.json` | No había manifiesto de la carpeta protegida | Registra hash de la biblia de miniaturas y títulos; coincidió byte por byte con v2 | Regla 1, F1 |
+| `09_PRUEBAS/RESULTADOS_CHEQUEO.md` | Resumen v2 quedó obsoleto tras ampliar las pruebas | Redirige al informe v3 con salidas reales y alcance | F2 |
+| `PENDIENTES_DE_LA_AUTORA.md`, `BUILD_NOTES.md`, `RESULTADOS_PRUEBAS.md`, `README.md` | No existían como documentos v3 | Entrega explicada, pendientes con qué/por qué/bloqueo, alcance y salidas reales | F2 |
+| Siete guías de `02_PARTES_DEL_VIDEO/` | Base v2 | Sin reescritura; solo se agrega al final de Cultura una aclaración sobre Studio y nueva ruta de recursos | Regla 1: solo agregados; hash de base registrado |
+| `99_ORIGINALES_INTACTOS/` y `04_MINIATURAS_Y_METADATA/` | Fuente protegida | Sin cambios; el verificador compara hashes | Regla 1, F1 |

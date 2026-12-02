@@ -1,0 +1,30 @@
+{
+  "02_PARTES_DEL_VIDEO/PART_01_HOOK.md": {
+    "base_bytes": 11432,
+    "base_sha256": "9c7282672b44e97ac6827a6bd0cda478aa12545a141410ceb3778220f7384b52"
+  },
+  "02_PARTES_DEL_VIDEO/PART_02_DATOS_BASICOS.md": {
+    "base_bytes": 10520,
+    "base_sha256": "690a04afae211acc8cc0735d56a224ef2c1d82efd62c9baddb533a3fb3f5a158"
+  },
+  "02_PARTES_DEL_VIDEO/PART_03_EXPERIENCIAS.md": {
+    "base_bytes": 10899,
+    "base_sha256": "4c38959cdc7254e36915d0b3bcb82e7a63195cdccaff8a45476400a795d56fc4"
+  },
+  "02_PARTES_DEL_VIDEO/PART_04_CULTURA.md": {
+    "base_bytes": 11097,
+    "base_sha256": "b242d2352d630a8879de94576293c32ac8e2cd64bf6bb30b614453ebb2098380"
+  },
+  "02_PARTES_DEL_VIDEO/PART_05_PRECAUCIONES.md": {
+    "base_bytes": 10090,
+    "base_sha256": "5759c0930d83e89a8c59089d41ce3e70186b816e204b63b3145794f55d40f5cc"
+  },
+  "02_PARTES_DEL_VIDEO/PART_06_RECOMENDACIONES.md": {
+    "base_bytes": 10520,
+    "base_sha256": "7c2ba019d1fab5d90a65b691504947ffdcf42d5041a88de4d4e4def29774e23c"
+  },
+  "02_PARTES_DEL_VIDEO/PART_07_CONCLUSION.md": {
+    "base_bytes": 10122,
+    "base_sha256": "23788681fc0cd9469729296cdc8453ab6693ef4c0b586cdaf00b2d2a8b47e985"
+  }
+}

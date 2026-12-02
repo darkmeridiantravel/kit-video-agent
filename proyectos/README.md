@@ -1,0 +1,1 @@
+Cada video tiene una carpeta propia. Copiá `_PLANTILLA_EPISODIO/` para crear un proyecto nuevo; no trabajes sobre la plantilla compartida ni registres aprobaciones que no ocurrieron. `nauru/` conserva el registro específico del episodio usado como referencia de estilo.
