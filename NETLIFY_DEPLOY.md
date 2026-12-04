@@ -11,10 +11,10 @@ Netlify debe estar conectado a este repositorio y a la rama `main`. `netlify.tom
 En Netlify, abrir **Project configuration → Environment variables** y agregar:
 
 - `OPENAI_API_KEY`: clave de API de OpenAI. Guardarla como secreto de Netlify, nunca en GitHub ni en archivos del navegador.
-- `OPENAI_MODEL`: opcional. Por defecto se usa `gpt-6.1-sol`.
+- `OPENAI_MODEL`: opcional. Por defecto se usa `gpt-6.2-sol`.
 - `JARVIS_ACCESS_CODE`: recomendado. Define un código privado para impedir que terceros usen la cuota de API.
 
-Después de cambiar variables, ejecutar un nuevo deploy para aplicarlas a las funciones.
+La función usa por defecto el modelo `gpt-6.2-sol` de OpenAI. Después de cambiar variables, ejecutar un nuevo deploy para aplicarlas a las funciones.
 
 ## Prueba básica
 
