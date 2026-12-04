@@ -82,10 +82,10 @@ exports.handler = async function handler(event) {
   const taskText = lastUserMessage ? lastUserMessage.content.toLowerCase() : "";
   const selectedContext = [];
   if (/(miniatura|miniaturas|t[ií]tulo|t[ií]tulos|thumbnail|portada)/i.test(taskText)) {
-    selectedContext.push("BIBLIA MAESTRA DE MINIATURAS Y TÍTULOS:\\n" + EXTRA_CONTEXT.thumbnails);
+    selectedContext.push("BIBLIA MAESTRA DE MINIATURAS Y TÍTULOS:\n" + EXTRA_CONTEXT.thumbnails);
   }
   if (/(estilo|edici[oó]n|montaje|ritmo|guion|gui[oó]n|narrativa|estructura)/i.test(taskText)) {
-    selectedContext.push("BIBLIA DE ESTILO GLOBAL:\\n" + EXTRA_CONTEXT.style);
+    selectedContext.push("BIBLIA DE ESTILO GLOBAL:\n" + EXTRA_CONTEXT.style);
   }
   const partPatterns = [
     /(hook|gancho|inicio|apertura|introducci[oó]n)/i,
@@ -99,15 +99,15 @@ exports.handler = async function handler(event) {
   const isFullScript = /(gui[oó]n completo|guion completo|todo el gui[oó]n|armar un gui[oó]n|escribir un gui[oó]n)/i.test(taskText);
   if (isFullScript) {
     EXTRA_CONTEXT.parts.forEach(function (part, index) {
-      selectedContext.push("GUÍA DE SECCIÓN " + (index + 1) + ":\\n" + part);
+      selectedContext.push("GUÍA DE SECCIÓN " + (index + 1) + ":\n" + part);
     });
   } else {
     partPatterns.forEach(function (pattern, index) {
-      if (pattern.test(taskText)) selectedContext.push("GUÍA DE SECCIÓN " + (index + 1) + ":\\n" + EXTRA_CONTEXT.parts[index]);
+      if (pattern.test(taskText)) selectedContext.push("GUÍA DE SECCIÓN " + (index + 1) + ":\n" + EXTRA_CONTEXT.parts[index]);
     });
   }
   const instructions = selectedContext.length
-    ? SYSTEM_PROMPT + "\\n\\nDOCUMENTACIÓN ESPECÍFICA PARA ESTA TAREA:\\n\\n" + selectedContext.join("\\n\\n")
+    ? SYSTEM_PROMPT + "\n\nDOCUMENTACIÓN ESPECÍFICA PARA ESTA TAREA:\n\n" + selectedContext.join("\n\n")
     : SYSTEM_PROMPT;
 
   try {
