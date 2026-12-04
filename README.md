@@ -23,3 +23,7 @@ Este kit es documental y contiene utilidades CLI; no contiene los medios ni el `
 - Cambios v3.1, incluida la ubicación de cada regla fusionada: `CHANGELOG_V3_1.md`.
 - Historia v3 y alcance de construcción: `CHANGELOG_V3.md` y `BUILD_NOTES.md`.
 - Verificación estructural: `06_HERRAMIENTAS/verificar_kit.py`.
+
+## Interfaz web JARVIS
+
+Se incluye una interfaz web conversacional para el Director audiovisual. Para publicarla en Netlify, configurá `OPENAI_API_KEY` como variable de entorno secreta (y opcionalmente `JARVIS_ACCESS_CODE`) y seguí `NETLIFY_DEPLOY.md`. Esta interfaz no ejecuta acciones de escritorio: el Operador continúa sujeto a registro y autorización reales.

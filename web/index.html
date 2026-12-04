@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d13">
+  <meta name="description" content="JARVIS — Director audiovisual de Dark Meridian.">
+  <title>JARVIS — Dark Meridian</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="JARVIS inicio"><span class="brand-mark">J</span><span class="brand-name"><strong>JARVIS</strong><small>DARK MERIDIAN</small></span></a>
+      <div class="side-separator"></div>
+      <p class="eyebrow">ESPACIO DE TRABAJO</p>
+      <div class="nav-item active"><span class="nav-icon">◈</span><span>Director audiovisual</span></div>
+      <div class="profile-card"><span class="pulse"></span><div><strong>Perfil activo</strong><small>Director · Kit v3.1</small></div></div>
+      <div class="sidebar-bottom">
+        <p class="eyebrow">MÓDULOS DEL KIT</p>
+        <div class="module"><span>01</span> Guion y narrativa</div>
+        <div class="module"><span>02</span> Edición y workflow</div>
+        <div class="module"><span>03</span> Títulos y miniaturas</div>
+        <div class="module"><span>04</span> Metadatos y créditos</div>
+        <div class="sidebar-disclaimer">La dirección creativa está disponible. El control de aplicaciones externas requiere un Operador autorizado.</div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="crumb"><span>WORKSPACE</span><i>/</i><strong>DIRECTOR</strong></div>
+        <div class="topbar-meta"><span class="status-dot" id="statusDot"></span><span id="statusLabel">CONECTANDO</span><span class="version">KIT 3.1</span></div>
+      </header>
+      <section class="workspace">
+        <section class="welcome" id="welcome">
+          <div class="emblem"><div class="emblem-core">J</div><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span></div>
+          <p class="eyebrow welcome-kicker">DARK MERIDIAN · SISTEMA DE DIRECCIÓN</p>
+          <h1>¿Qué vamos a<br><em>crear hoy?</em></h1>
+          <p class="welcome-copy">Soy Jarvis, tu Director audiovisual. Trabajo siguiendo las biblias y el workflow del canal, con criterio editorial, control de calidad y atención a los detalles.</p>
+          <div class="suggestions">
+            <button class="suggestion" type="button" data-prompt="Quiero desarrollar un guion para un nuevo país. Ayudame a definir el enfoque narrativo, la estructura y los momentos de mayor interés."><span class="suggestion-icon">✳</span><span><strong>Desarrollar un guion</strong><small>Idea, estructura y narrativa</small></span><b>↗</b></button>
+            <button class="suggestion" type="button" data-prompt="Analizá este concepto de video y proponé títulos y miniaturas siguiendo la biblia maestra del canal. Primero te paso la idea o el guion."><span class="suggestion-icon">◉</span><span><strong>Título + miniatura</strong><small>Curiosidad, emoción y claridad</small></span><b>↗</b></button>
+            <button class="suggestion" type="button" data-prompt="Quiero planificar la edición de un episodio. Ayudame a organizar etapas, prioridades, recursos y puntos de aprobación según el workflow."><span class="suggestion-icon">⌁</span><span><strong>Planificar una edición</strong><small>Workflow y dirección</small></span><b>↗</b></button>
+            <button class="suggestion" type="button" data-prompt="Quiero revisar una parte de un guion. Voy a compartir el texto y necesito que detectes problemas de ritmo, claridad, narrativa y coherencia con el estilo del canal."><span class="suggestion-icon">⌕</span><span><strong>Revisar un guion</strong><small>Ritmo, tono y coherencia</small></span><b>↗</b></button>
+          </div>
+          <div class="notice"><span>i</span><p><strong>Alcance actual:</strong> Jarvis puede dirigir, analizar y preparar planes desde esta web. El control de DaVinci y de tu computadora permanece desactivado hasta registrar y autorizar el Operador.</p></div>
+          <div class="setup-warning" id="setupWarning" hidden></div>
+        </section>
+        <section class="chat" id="chat" hidden>
+          <div class="chat-header"><div><p class="eyebrow">SESIÓN DE TRABAJO</p><h2>Director audiovisual</h2></div><button class="new-chat" id="newChat" type="button">＋ Nuevo chat</button></div>
+          <div class="messages" id="messages" aria-live="polite"></div>
+        </section>
+        <section class="access-panel" id="accessPanel" hidden>
+          <div><strong>Acceso protegido</strong><small>Esta instancia de Jarvis requiere un código de acceso.</small></div>
+          <input id="accessCode" type="password" autocomplete="current-password" placeholder="Código de acceso">
+          <button id="unlockButton" type="button">Desbloquear</button>
+        </section>
+        <form class="composer" id="composer">
+          <label class="sr-only" for="messageInput">Escribí un mensaje para Jarvis</label>
+          <textarea id="messageInput" rows="1" maxlength="12000" placeholder="Escribile a Jarvis... (Enter para enviar · Shift + Enter para salto de línea)" required></textarea>
+          <div class="composer-bottom"><span><i></i> RESPUESTAS BASADAS EN EL KIT OFICIAL</span><button id="sendButton" type="submit"><span>Enviar</span><b>↑</b></button></div>
+        </form>
+        <p class="fine-print">Jarvis puede cometer errores. Verificá información externa y aprobá personalmente las decisiones y acciones importantes.</p>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

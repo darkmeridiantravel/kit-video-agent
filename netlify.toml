@@ -1,0 +1,16 @@
+# Publicar los archivos del sitio desde web/. Mantener las funciones fuera del directorio público.
+[build]
+  base = "."
+  publish = "web"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
